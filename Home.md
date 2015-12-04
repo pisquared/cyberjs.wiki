@@ -21,6 +21,9 @@ Backend
 
 
 # Data Model
+The remote backend persistence holds all systems.  
+The local storage holds all systems and system instances that belong to the current user.  
+The application scope holds the current system and its current instance.
 ## Persistent data model (Parse.com)
 See readme.md
 
